@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — IJA Import & Export</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <div class="brand">
+        <img src="img/logo.png" alt="IJA Logo" class="logo">
+        <div class="brand-text"><h1>IJA Import & Export</h1></div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="btn-contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h2>Contact Us</h2>
+    <p>Questions or business inquiries — reach out to us.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Contact Information</h3>
+        <p>Dire Dawa, Ethiopia</p>
+        <p>Email: <a href="mailto:esmailjibril0@gmail.com">esmailjibril0@gmail.com</a></p>
+        <p>Phone: +251 XXXXXXXXX</p>
+        <p><strong>Office Hours:</strong> Mon–Fri, 09:00–17:00</p>
+      </div>
+      <div class="contact-card">
+        <h3>Send a Message</h3>
+        <!-- Simple mailto fallback for static hosting -->
+        <form id="contactForm" onsubmit="return sendMail();">
+          <label>Name<br><input type="text" id="name" required></label>
+          <label>Email<br><input type="email" id="email" required></label>
+          <label>Subject<br><input type="text" id="subject" required></label>
+          <label>Message<br><textarea id="message" rows="6" required></textarea></label>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p class="small">If the mail client doesn't open on your device, email us directly at <a href="mailto:esmailjibril0@gmail.com">esmailjibril0@gmail.com</a></p>
+      </div>
+    </div>
+
+    <h3>Our Location</h3>
+    <div class="map-wrap">
+      <iframe title="IJA Location" src="https://www.google.com/maps?q=Dire+Dawa+Ethiopia&output=embed" loading="lazy"></iframe>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>IJA Import & Export</h4>
+        <p>Dire Dawa, Ethiopia<br>Email: <a href="mailto:esmailjibril0@gmail.com">esmailjibril0@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <nav class="footer-nav">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+    <div class="copyright">© 2025 IJA Import & Export</div>
+  </footer>
+  <script src="js/scripts.js"></script>
+</body>
+</html>
